@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-br">
+ <head> 
+     <meta charset="UTF-8">
+
+     <title></title>
+     <style>
+         body { font: 20px Arial; }
+          button { font-size:20px; padding: 30px;}
+         </style>
+</head>
+<body>
+      <h1>trabalhando com numeros</h1>
+    
+      calcular<button onclick="calcular()">clique para calcular</button>
+    </body>
+    </html> 
